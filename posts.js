@@ -11,16 +11,16 @@
    link:   optional button, e.g. to a Facebook post
    ========================================================= */
 window.SITE_POSTS = [
-   window.SITE_POSTS = [
-  {
-    date: "2026-12-14",
-    video: "assets/posts/2026-12-14-field-visit.mp4",
-    ...
-  },
 
   {
-    date: "2026-11-08",
-    ...
+    date: "2026-12-14",
+    video: "assets/2026-12-14-field-visit.mp4",
+    poster: "assets/2026-12-14-field-visit.jpg",
+    text: {
+      bn: "প্রজেক্ট পেয়ালার ওপারে-র প্রথম ফিল্ড ভিজিট। চা-বাগানে গিয়ে আমরা শুনেছি, জানতে চেয়েছি, আর সব কিছু ডকুমেন্টেড ভাবে আপনাদের সামনে তুলে আনব। আসুন, উষ্ণতার এই গল্পে, যাদের নামটুকুও নেই।",
+      en: "Our first field visit for Peyalar Opare. We went to the tea gardens to listen and learn, and we'll share everything with you, fully documented. Join us in this story of warmth."
+    }
+  },
 
   {
     date: "2026-11-08",
