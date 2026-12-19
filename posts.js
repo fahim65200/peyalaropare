@@ -11,6 +11,16 @@
    link:   optional button, e.g. to a Facebook post
    ========================================================= */
 window.SITE_POSTS = [
+   window.SITE_POSTS = [
+  {
+    date: "2026-12-14",
+    video: "assets/posts/2026-12-14-field-visit.mp4",
+    ...
+  },
+
+  {
+    date: "2026-11-08",
+    ...
 
   {
     date: "2026-11-08",
