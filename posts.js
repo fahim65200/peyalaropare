@@ -14,6 +14,20 @@ window.SITE_POSTS = [
 
   {
     date: "2026-12-22",
+    images: [
+      "assets/posts/2026-12-22-clothes-drive-1.jpg",
+      "assets/posts/2026-12-22-clothes-drive-2.jpg",
+      "assets/posts/2026-12-22-clothes-drive-3.jpg",
+      "assets/posts/2026-12-22-clothes-drive-4.jpg"
+    ],
+    text: {
+      bn: "ঢাকা জুড়ে কাপড় সংগ্রহ চলছে। পুরোনো হোক বা নতুন, শীতের হোক বা গরমের, পরিষ্কার ও ব্যবহারযোগ্য যেকোনো কাপড়ই চা-বাগানের পরিবারগুলোর কাছে উষ্ণতা হয়ে পৌঁছাবে। কাপড় দিতে যোগাযোগ করুন: 01407112246। ছবি: মীর সাকিব আল-নূর, ছবিতে থাকা সবার সম্মতি নিয়ে তোলা।",
+      en: "We're collecting clothes across Dhaka. Old or new, winter or summer, any clean and wearable clothes will reach tea-garden families as warmth. To donate, call 01407112246. Photos by Mir Sakib Al-Noor, taken with the consent of everyone pictured."
+    }
+  },
+
+  {
+    date: "2026-12-22",
     video: "assets/2026-12-22-beyond-the-cup.mp4",
     poster: "assets/2026-12-22-beyond-the-cup.jpg",
     text: {
