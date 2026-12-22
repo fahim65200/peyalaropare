@@ -305,8 +305,8 @@
     function openPost(k) {
       cur = list[k]; idx = 0;
       paintMedia();
-      const link = cur.link && cur.link.url
-        ? `<a class="btn btn-line dark" href="${escHtml(cur.link.url)}" target="_blank" rel="noopener">${escHtml(L(cur.link.en || "Open", cur.link.bn || "খুলুন"))}</a>` : "";
+      const link = [].concat(cur.links || [], cur.link ? [cur.link] : []).filter(l => l && l.url)
+        .map(l => `<a class="btn btn-line dark" href="${escHtml(l.url)}" target="_blank" rel="noopener">${escHtml(L(l.en || "Open", l.bn || "খুলুন"))}</a>`).join("");
       $("#postBody").innerHTML = `<time>${escHtml(fmtDate(cur.date))}</time><p>${escHtml(caption(cur))}</p>
         <div class="post-actions">${link}<a class="btn btn-ember" href="#donate">${L("Send warmth", "উষ্ণতা পাঠান")}</a></div>`;
       $("#postBody .btn-ember").addEventListener("click", () => { const m = $("#postModal"); m.hidden = true; document.body.style.overflow = ""; $("#postMedia").innerHTML = ""; });

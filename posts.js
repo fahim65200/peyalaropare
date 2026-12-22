@@ -13,6 +13,20 @@
 window.SITE_POSTS = [
 
   {
+    date: "2026-12-22",
+    video: "assets/2026-12-22-beyond-the-cup.mp4",
+    poster: "assets/2026-12-22-beyond-the-cup.jpg",
+    text: {
+      bn: "প্রতিটি চায়ের কাপের পেছনে একটি গল্প আছে। আমাদের টিমের সদস্য মোহাম্মদ ফাহিম মুরশেদ লিখেছেন \"Beyond the Cup\", বাংলাদেশের চা-শ্রমিকদের জীবন, ঐতিহ্য আর সংগ্রামের গল্প, আন্তর্জাতিক পাঠকদের জন্য। বইটি থেকে তিনি যে রয়্যালটি পাবেন, তার পুরোটাই যাবে প্রজেক্ট পেয়ালার ওপারে-তে, চা-শ্রমিক পরিবারগুলোর পাশে দাঁড়াতে। বইটি কিনে আপনিও পাশে থাকতে পারেন।",
+      en: "Every cup of tea has a story. Our team member Mohammed Fahim Murshed has written \"Beyond the Cup\", inviting an international audience to discover the lives, traditions and challenges of Bangladesh's tea workers. All royalties he receives go directly to Project Peyalar Opare to support tea-worker families. Look beyond the cup. Stand beside them."
+    },
+    links: [
+      { url: "https://www.amazon.com/dp/B0HSSKWPJ9", en: "Paperback on Amazon", bn: "পেপারব্যাক (Amazon)" },
+      { url: "https://www.amazon.com/dp/B0HSNQL3PL", en: "Kindle eBook", bn: "কিন্ডল ই-বুক" }
+    ]
+  },
+
+  {
     date: "2026-12-14",
     video: "assets/2026-12-14-field-visit.mp4",
     poster: "assets/2026-12-14-field-visit.jpg",
